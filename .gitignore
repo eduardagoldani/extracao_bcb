@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tests & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite database (rebuilt automatically from catalog + data/raw snapshots)
+data/br_dsge.sqlite
+data/br_dsge.sqlite-journal
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
